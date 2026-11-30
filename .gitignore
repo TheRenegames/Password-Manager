@@ -1,0 +1,75 @@
+# The tech stack is not chosen yet, so this covers Windows + Android in general.
+# Add framework-specific entries once it is.
+
+# --- Vaults and secrets: must never be committed ---
+*.db
+*.db-*
+*.db3
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.kdbx
+bitwarden_export*
+bitwarden_encrypted_export*
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.jks
+*.keystore
+key.properties
+keystore.properties
+
+# --- Android / Gradle ---
+.gradle/
+local.properties
+.externalNativeBuild/
+.cxx/
+captures/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.hprof
+
+# --- Build output and dependencies ---
+build/
+dist/
+out/
+node_modules/
+[Bb]in/[Dd]ebug/
+[Bb]in/[Rr]elease/
+[Oo]bj/
+*.exe
+*.dll
+*.pdb
+*.msi
+*.msix
+
+# --- Logs and temporary files ---
+*.log
+*.tmp
+*.bak
+*.swp
+
+# --- Editors ---
+.idea/
+*.iml
+.vs/
+*.user
+*.suo
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# --- Operating systems ---
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+.DS_Store
